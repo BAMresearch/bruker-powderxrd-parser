@@ -9,7 +9,7 @@ import re
 from datetime import datetime
 
 import matplotlib.pyplot as plt
-from bam_masterdata.datamodel.activities import PowderXRDMeasurement
+from bam_masterdata.datamodel.v0.activities import PowderXRDMeasurement
 from bam_masterdata.parsing import AbstractParser
 
 from .data_classes import BrukerExperiment, MetadataRule
